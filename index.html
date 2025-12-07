@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nike</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        min-width: auto;
+        margin: 0;
+        background-color: #e2ddfe;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      main {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+
+      #main {
+        position: relative;
+        height: 400px;
+        width: 100%;
+        max-width: 270px;
+        background: linear-gradient(to right, #a89eda, 50%, #49455e);
+        border-radius: 5%;
+      }
+
+      #sub {
+        position: absolute;
+        bottom: 0%;
+        height: 50%;
+        width: 100%;
+        border-radius: 5%;
+        background-color: white;
+        display: block;
+      }
+
+      #like {
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-start;
+        position: absolute;
+        top: 3%;
+        right: 5%;
+        cursor: pointer;
+      }
+
+      #like a {
+        display: block;
+        cursor: pointer;
+      }
+
+      #like img {
+        cursor: pointer;
+        display: block;
+        height: 30px;
+        width: 30px;
+      }
+
+      #nike {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: -2%;
+        left: 3%;
+      }
+
+      #nikeImg {
+        height: 80%;
+        width: 100%;
+      }
+      button {
+        margin-left: 5%;
+        padding: 1%;
+        font-size: 80%;
+        border: 1px solid #46454c;
+        background-color: white;
+        border-radius: 5%;
+        cursor: pointer;
+      }
+      p {
+        margin-left: 5%;
+        font-size: 85%;
+      }
+
+      #shoeDetails {
+        position: relative;
+        top: -3%;
+        font-size: 70%;
+        font-weight: 200;
+      }
+      span {
+        margin-left: 5%;
+        line-height: 20px;
+        display: inline;
+      }
+      #add {
+        position: absolute;
+        right: 3%;
+        bottom: 5%;
+        width: 55%;
+        height: 18%;
+        background-color: #5e568b;
+        color: white;
+        border-radius: 10px;
+      }
+      #likeImage {
+        cursor: pointer;
+        height: 30px;
+        width: 30px;
+        position: absolute;
+        top: 3%;
+        right: 5%;
+        z-index: 10; /* ensure it sits above other elements */
+      }
+      #add:hover {
+        color: white;
+        background-color: #4b456d;
+        width: 60%;
+        height: 18%;
+        position: absolute;
+        right: 3%;
+        bottom: 8%;
+        font-size: 1rem;
+        transform-origin: center;
+        cursor: pointer;
+        transform: scaleY(1.1);
+        transition: opacity 0.5s ease-in, transform 0.5s ease;
+      }
+      #add:active {
+        opacity: 0.8;
+      }
+      button:hover {
+        background-color: #5e568b;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div id="main">
+        <img
+          src="./heart.png"
+          alt="like"
+          id="likeImage"
+          onclick="this.src = this.src.includes('redHeart.png') ? './heart.png' : './redHeart.png'; console.log('clicked, new src =', this.src);"
+        />
+
+        <picture id="nike">
+          <img src="./nike.png" alt="Nike" id="nikeImg" />
+        </picture>
+
+        <div id="sub">
+          <h1 style="font-size: large; color: #46454c; margin: 5%">
+            Nike Running Shoe
+          </h1>
+
+          <button id="shoeDetails">EU38</button>
+          <button id="shoeDetails">BLACK/WHITE</button>
+
+          <p style="line-height: 18px; position: relative; top: -3%">
+            Crossing hardwood comfort with off-court flair. '80s-inspired
+            construction, bold details and nothin' -but-net style.
+          </p>
+
+          <span>
+            <cite style="font-size: 80%">PRICE</cite>
+            <strong style="display: block; margin-left: 5%; font-size: large"
+              >$69.99</strong
+            >
+            <button id="add">Add to cart</button>
+          </span>
+        </div>
+      </div>
+    </main>
+  </body>
+
+  <script>
+    // No extra JS needed; logic is inline on the image's onclick.
+  </script>
+</html>
