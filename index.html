@@ -73,6 +73,7 @@
         position: absolute;
         top: -2%;
         left: 3%;
+        transition: all 2s ease-out;
       }
 
       #nikeImg {
@@ -121,7 +122,7 @@
         position: absolute;
         top: 3%;
         right: 5%;
-        z-index: 10; /* ensure it sits above other elements */
+        z-index: 10;
       }
       #add:hover {
         color: white;
@@ -143,6 +144,17 @@
       button:hover {
         background-color: #5e568b;
         color: white;
+      }
+      #nike:hover {
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: -30%;
+        left: -3%;
+        rotate: 20deg;
+      }
+      #nikeImg :hover {
+        box-shadow: 10px 10px 5px 5px seagreen;
       }
     </style>
   </head>
@@ -186,6 +198,9 @@
   </body>
 
   <script>
-    // No extra JS needed; logic is inline on the image's onclick.
+    document.getElementById("nikeImg").addEventListener("onclick", function () {
+      console.log("event triggered");
+      this.src = "./nikeMirror.png";
+    });
   </script>
 </html>
